@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.env
+*.dpapi
+.gemini/
+*_qa_report.md
+*_deterministic_qa.md
+*_deterministic_qa.json
+*.tmp
+.DS_Store
+Thumbs.db
